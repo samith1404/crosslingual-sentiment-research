@@ -1,0 +1,21 @@
+model,params,fold,accuracy,macro_f1,precision,recall
+Multinomial Naive Bayes,alpha=0.01,1,0.7899,0.7902,0.8012,0.7825
+Multinomial Naive Bayes,alpha=0.01,2,0.8075,0.8199,0.8282,0.8126
+Multinomial Naive Bayes,alpha=0.01,3,0.7681,0.77,0.8403,0.7281
+Multinomial Naive Bayes,alpha=0.01,4,0.8302,0.8357,0.8417,0.8305
+Multinomial Naive Bayes,alpha=0.01,5,0.7699,0.7935,0.8215,0.7745
+Logistic Regression,C=0.1,1,0.8185,0.806,0.8212,0.802
+Logistic Regression,C=0.1,2,0.8389,0.8456,0.8543,0.8407
+Logistic Regression,C=0.1,3,0.8142,0.8658,0.8619,0.8699
+Logistic Regression,C=0.1,4,0.8441,0.8479,0.8516,0.8453
+Logistic Regression,C=0.1,5,0.8065,0.8409,0.8497,0.8417
+Linear SVC,C=0.01,1,0.8186,0.8057,0.8213,0.8018
+Linear SVC,C=0.01,2,0.8396,0.8458,0.8544,0.8412
+Linear SVC,C=0.01,3,0.8144,0.863,0.8613,0.8647
+Linear SVC,C=0.01,4,0.8471,0.8508,0.8541,0.8484
+Linear SVC,C=0.01,5,0.8069,0.8393,0.8488,0.8402
+Random Forest,n_est=100_depth=None,1,0.8063,0.7974,0.8043,0.7947
+Random Forest,n_est=100_depth=None,2,0.7951,0.8078,0.8092,0.8068
+Random Forest,n_est=100_depth=None,3,0.7976,0.8523,0.8498,0.8557
+Random Forest,n_est=100_depth=None,4,0.8297,0.8331,0.8369,0.8305
+Random Forest,n_est=100_depth=None,5,0.8018,0.8373,0.8416,0.8383

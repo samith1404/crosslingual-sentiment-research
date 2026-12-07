@@ -1,0 +1,11 @@
+model,params,fold,accuracy,macro_f1,precision,recall
+Multinomial Naive Bayes,alpha=0.01,1,0.7803,0.789,0.8007,0.7869
+Multinomial Naive Bayes,alpha=0.01,2,0.8027,0.7004,0.8687,0.6739
+Multinomial Naive Bayes,alpha=0.01,3,0.7886,0.8088,0.8201,0.806
+Multinomial Naive Bayes,alpha=0.01,4,0.793,0.7768,0.8498,0.7453
+Multinomial Naive Bayes,alpha=0.01,5,0.8132,0.8358,0.8389,0.834
+Multinomial Naive Bayes,alpha=0.01,6,0.8185,0.8422,0.8433,0.8414
+Multinomial Naive Bayes,alpha=0.01,7,0.4438,0.3948,0.3581,0.488
+Multinomial Naive Bayes,alpha=0.01,8,0.7229,0.7387,0.7998,0.7126
+Multinomial Naive Bayes,alpha=0.01,9,0.8129,0.8535,0.853,0.854
+Multinomial Naive Bayes,alpha=0.01,10,0.7305,0.644,0.8152,0.6152

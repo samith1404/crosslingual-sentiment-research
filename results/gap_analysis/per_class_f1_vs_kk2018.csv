@@ -1,0 +1,5 @@
+Sentiment Class,Linear SVC Baseline F1 (%),SemEval-2020 Winner KK2018 F1 (%),Absolute Gap (pp),Relative Deficit (%)
+Negative,68.43%,76.90%,-8.47 pp,-11.01%
+Neutral,60.41%,68.90%,-8.49 pp,-12.32%
+Positive,73.64%,79.90%,-6.26 pp,-7.84%
+Macro Average,67.49%,75.23%,-7.74 pp,-10.29%

@@ -1,0 +1,5 @@
+Model Configuration,Test Weighted F1 (%),Bootstrap Mean (%),Standard Error,95% Confidence Interval
+"Baseline (Word 1-2, C=0.1)",67.23%,67.21%,0.861%,"[65.42%, 68.84%]"
+Variant A (Repaired + Emoji Tokens),67.77%,67.73%,0.866%,"[65.97%, 69.49%]"
+"Variant B (Char_wb 2-5, 50k)",68.35%,68.37%,0.873%,"[66.72%, 70.02%]"
+"Variant C (FeatureUnion, Repaired Text)",68.21%,68.19%,0.858%,"[66.60%, 69.94%]"

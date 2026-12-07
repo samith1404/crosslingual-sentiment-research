@@ -1,0 +1,11 @@
+model,params,fold,accuracy,macro_f1,precision,recall
+Logistic Regression,C=1.0,1,0.8291,0.8289,0.829,0.83
+Logistic Regression,C=1.0,2,0.8337,0.8337,0.8349,0.8356
+Logistic Regression,C=1.0,3,0.8407,0.8405,0.8405,0.8416
+Logistic Regression,C=1.0,4,0.8372,0.8372,0.8383,0.839
+Logistic Regression,C=1.0,5,0.8556,0.8555,0.8554,0.8565
+Logistic Regression,C=1.0,6,0.8603,0.8603,0.861,0.8619
+Logistic Regression,C=1.0,7,0.8452,0.8448,0.8446,0.845
+Logistic Regression,C=1.0,8,0.8463,0.8462,0.8466,0.8477
+Logistic Regression,C=1.0,9,0.8591,0.8591,0.8597,0.8607
+Logistic Regression,C=1.0,10,0.8324,0.8323,0.8336,0.8343

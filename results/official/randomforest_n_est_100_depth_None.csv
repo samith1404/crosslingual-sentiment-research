@@ -1,0 +1,2 @@
+model,params,accuracy,weighted_f1,macro_f1
+Random Forest,n_est=100_depth=None,0.5883,0.5901,0.594

@@ -1,0 +1,3 @@
+language,model,C,test_weighted_f1,ci_low,ci_high,majority_baseline_f1
+Tamil-English,Logistic Regression,1.0,0.5957,0.5785,0.6122,0.4466
+Malayalam-English,Linear SVM,1.0,0.6819,0.6587,0.7046,0.2442

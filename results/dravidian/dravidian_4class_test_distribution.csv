@@ -1,0 +1,9 @@
+language,label,count,percentage
+Tamil-English,Positive,2503,59.72
+Tamil-English,unknown_state,631,15.06
+Tamil-English,Negative,547,13.05
+Tamil-English,Mixed_feelings,510,12.17
+Malayalam-English,Positive,755,41.57
+Malayalam-English,unknown_state,645,35.52
+Malayalam-English,Negative,285,15.69
+Malayalam-English,Mixed_feelings,131,7.21

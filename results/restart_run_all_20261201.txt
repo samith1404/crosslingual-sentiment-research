@@ -1,0 +1,194 @@
+==============================================================================
+REQUIREMENT #23: RESTART & RUN ALL — FULL REPRODUCIBILITY & DIFF REPORT
+Date: 2026-12-01
+==============================================================================
+
+STEP 1: BASELINE BACKUP
+  Backup directory: /tmp/results_baseline_20261130_1121/
+  Files hashed in artefact/results/: 132
+
+STEP 2: CLEAN VIRTUAL ENVIRONMENT
+  Python version: Python 3.12.0
+  Virtualenv: /tmp/req23_venv (built from scratch via pip install -r artefact/requirements.txt)
+  Failed packages: None (0 failures; all pinned packages including statsmodels==0.15.0 and nltk==3.10.3 installed cleanly)
+
+STEP 3: RESTART & RUN ALL (12 LOCAL NOTEBOOKS, FRESH KERNEL EACH)
+  01_dataset_verification.ipynb              | COMPLETED |   321.78s
+  02_sentimix_preparation.ipynb              | COMPLETED |    22.69s
+  03_text_preprocessing.ipynb                | COMPLETED |    48.94s
+  04_pipeline_analysis.ipynb                 | COMPLETED |    14.51s
+  05_language_identification.ipynb           | COMPLETED |   138.32s
+  06_classical_nlp_baseline.ipynb            | COMPLETED |  1401.09s
+  07_vocabulary_construction.ipynb           | COMPLETED |   187.07s
+  08_official_benchmark.ipynb                | COMPLETED |   916.79s
+  09_dravidian_first_look.ipynb              | COMPLETED |   709.88s
+  10_gap_analysis.ipynb                      | COMPLETED |   107.31s
+  12_results_summary.ipynb                   | COMPLETED |   105.63s
+  14_shap_figures.ipynb                      | COMPLETED |    11.23s
+  TOTAL: 12 / 12 COMPLETED in 3985.24s (66.4 min)
+  (Colab GPU notebooks 11, 13, 15 were NOT run; their stored outputs were preserved untouched.)
+
+STEP 4: BYTE-LEVEL DIFF OF artefact/results/ AGAINST BASELINE
+  Files overwritten during this run (mtime < 2h): 78
+  Byte-for-byte identical files: 132 / 132
+  Differing files: 0 (not even the documented 0.01 Tamil-English LR drift occurred)
+  Appeared files: 0
+  Disappeared files: 0
+
+  List of all 132 byte-identical files (SHA-256 unchanged):
+    fb381a16bf4be3b2  cross_corpus_dataset_comparison.csv
+    005d01c431408016  cv/lid_all_folds.csv
+    6b856f2a27190aa3  cv/lid_default.csv
+    067dded7c8f2349d  cv/lid_group_kfold.csv
+    0c1067b2d7089c2f  cv/lid_linearsvc_C_0.01.csv
+    0f48b1a4172e582c  cv/lid_linearsvc_C_0.1.csv
+    6401ab707383538f  cv/lid_linearsvc_C_1.0.csv
+    5c3a9051f50b5c24  cv/lid_linearsvc_C_10.0.csv
+    5a9d6212400a83d4  cv/lid_logisticregression_C_0.01.csv
+    a00336db005eb404  cv/lid_logisticregression_C_0.1.csv
+    00ba2ccfd95616bf  cv/lid_logisticregression_C_1.0.csv
+    5cdcea71f2ecded2  cv/lid_logisticregression_C_10.0.csv
+    c1d6b50ea1c4063a  cv/lid_multinomialnaivebayes_alpha_0.01.csv
+    05125be9541825fc  cv/lid_multinomialnaivebayes_alpha_0.1.csv
+    7e75ef616d65114d  cv/lid_multinomialnaivebayes_alpha_0.5.csv
+    5396aea2f870b484  cv/lid_multinomialnaivebayes_alpha_1.0.csv
+    bc356e3a831e4738  cv/lid_randomforest_n_est_100_depth_20.csv
+    f86c5db2cf571e4b  cv/lid_randomforest_n_est_100_depth_50.csv
+    5c6e00709d9271b1  cv/lid_randomforest_n_est_100_depth_None.csv
+    9640f432e499b58f  cv/lid_randomforest_n_est_300_depth_None.csv
+    f6e55c5ebb0195a4  cv/lid_tuning_linearsvc.csv
+    97664f39a40c3213  cv/lid_tuning_logisticregression.csv
+    226181d8ae53c30f  cv/lid_tuning_multinomialnaivebayes.csv
+    eb123d2dc30408b2  cv/lid_tuning_randomforest.csv
+    62cceaa77db5b0ae  cv/sentiment_all_folds.csv
+    62cceaa77db5b0ae  cv/sentiment_dedup_all_folds.csv
+    ab7a5096765cb111  cv/sentiment_dedup_default.csv
+    5c090f2ecc0a19ae  cv/sentiment_dedup_linearsvc_C_0.01.csv
+    a63e9d44d5570c11  cv/sentiment_dedup_linearsvc_C_0.1.csv
+    5d3ca42dcc4bf66c  cv/sentiment_dedup_linearsvc_C_1.0.csv
+    27f4bf5b4f183126  cv/sentiment_dedup_linearsvc_C_10.0.csv
+    ff2f1d011853713b  cv/sentiment_dedup_logisticregression_C_0.01.csv
+    6c3dfae60d471c98  cv/sentiment_dedup_logisticregression_C_0.1.csv
+    93e1515bab4c66b3  cv/sentiment_dedup_logisticregression_C_1.0.csv
+    e313f29076019dcd  cv/sentiment_dedup_logisticregression_C_10.0.csv
+    046be198d571e0f3  cv/sentiment_dedup_multinomialnaivebayes_alpha_0.01.csv
+    7b78645ae21b3d79  cv/sentiment_dedup_multinomialnaivebayes_alpha_0.1.csv
+    b4930f7cd613c68d  cv/sentiment_dedup_multinomialnaivebayes_alpha_0.5.csv
+    4a9ed1240b7ce9d6  cv/sentiment_dedup_multinomialnaivebayes_alpha_1.0.csv
+    0a5199bfc8dac701  cv/sentiment_dedup_randomforest_n_est_100_depth_20.csv
+    a73129e9e17394e8  cv/sentiment_dedup_randomforest_n_est_100_depth_50.csv
+    9bccd677492e1cb8  cv/sentiment_dedup_randomforest_n_est_100_depth_None.csv
+    222b84382236b404  cv/sentiment_dedup_randomforest_n_est_300_depth_None.csv
+    a315cc652f99aa24  cv/sentiment_dedup_tuning_linearsvc.csv
+    ded2aabf534105a1  cv/sentiment_dedup_tuning_logisticregression.csv
+    6ba97908ee4b579b  cv/sentiment_dedup_tuning_multinomialnaivebayes.csv
+    3cef9b0077085672  cv/sentiment_dedup_tuning_randomforest.csv
+    ab7a5096765cb111  cv/sentiment_default.csv
+    5c090f2ecc0a19ae  cv/sentiment_linearsvc_C_0.01.csv
+    a63e9d44d5570c11  cv/sentiment_linearsvc_C_0.1.csv
+    5d3ca42dcc4bf66c  cv/sentiment_linearsvc_C_1.0.csv
+    27f4bf5b4f183126  cv/sentiment_linearsvc_C_10.0.csv
+    ff2f1d011853713b  cv/sentiment_logisticregression_C_0.01.csv
+    6c3dfae60d471c98  cv/sentiment_logisticregression_C_0.1.csv
+    93e1515bab4c66b3  cv/sentiment_logisticregression_C_1.0.csv
+    e313f29076019dcd  cv/sentiment_logisticregression_C_10.0.csv
+    046be198d571e0f3  cv/sentiment_multinomialnaivebayes_alpha_0.01.csv
+    7b78645ae21b3d79  cv/sentiment_multinomialnaivebayes_alpha_0.1.csv
+    b4930f7cd613c68d  cv/sentiment_multinomialnaivebayes_alpha_0.5.csv
+    4a9ed1240b7ce9d6  cv/sentiment_multinomialnaivebayes_alpha_1.0.csv
+    0a5199bfc8dac701  cv/sentiment_randomforest_n_est_100_depth_20.csv
+    a73129e9e17394e8  cv/sentiment_randomforest_n_est_100_depth_50.csv
+    9bccd677492e1cb8  cv/sentiment_randomforest_n_est_100_depth_None.csv
+    222b84382236b404  cv/sentiment_randomforest_n_est_300_depth_None.csv
+    a315cc652f99aa24  cv/sentiment_tuning_linearsvc.csv
+    ded2aabf534105a1  cv/sentiment_tuning_logisticregression.csv
+    6ba97908ee4b579b  cv/sentiment_tuning_multinomialnaivebayes.csv
+    3cef9b0077085672  cv/sentiment_tuning_randomforest.csv
+    50fc43987d48d221  dravidian/dravidian_4class_all_models.csv
+    940d44c7f5931522  dravidian/dravidian_4class_results.csv
+    2ecfea573847094e  dravidian/dravidian_4class_test_distribution.csv
+    e6e9b3aab8a26395  gap_analysis/confusion_matrix_test.csv
+    fb381a16bf4be3b2  gap_analysis/cross_corpus_dataset_comparison.csv
+    d652eefcbc473879  gap_analysis/misclassified_test_20_sample.csv
+    853a1e31d42c6ab0  gap_analysis/per_class_f1_vs_kk2018.csv
+    5c888cf2d725088a  gap_analysis/variant_bootstrap_ci_summary.csv
+    0e3c58b76507964c  misclassified_test_20_sample.csv
+    6a485f4a9e099a63  official/dev_tuning_summary.csv
+    c978e4e38ee13ecc  official/linearsvc_C_0.01.csv
+    f423dc429589f11c  official/linearsvc_C_0.1.csv
+    65b60d44083aaa48  official/linearsvc_C_1.0.csv
+    18ff51dc6f1d3543  official/linearsvc_C_10.0.csv
+    fcec53265b172e2e  official/logisticregression_C_0.01.csv
+    130c06d38b201cfc  official/logisticregression_C_0.1.csv
+    2fdd50f7ee368d44  official/logisticregression_C_1.0.csv
+    1c3480b2ff540336  official/logisticregression_C_10.0.csv
+    3c12a42aa0e43619  official/multinomialnaivebayes_alpha_0.01.csv
+    576a35518d6008d7  official/multinomialnaivebayes_alpha_0.1.csv
+    b6af535d1d589a68  official/multinomialnaivebayes_alpha_0.5.csv
+    fca21e94cb83a62c  official/multinomialnaivebayes_alpha_1.0.csv
+    095c93b62edc08ef  official/randomforest_n_est_100_depth_20.csv
+    98c250fd32342b26  official/randomforest_n_est_100_depth_50.csv
+    a05dfb9915a1d1a0  official/randomforest_n_est_100_depth_None.csv
+    cc161985958c5f5d  official/randomforest_n_est_300_depth_None.csv
+    3702dbaa9961c34c  official/test_all_models_with_ci.csv
+    1794d33ed8441b79  official/test_evaluation_summary.csv
+    1386b3f37e846e50  shap/faithfulness_sanity_check.csv
+    7edbdb15654d1bd0  shap/faithfulness_with_ci.csv
+    5ea69b617172932c  shap/fig1_top_words_by_shap.png
+    5c5b38f1f141f07d  shap/fig2_jaccard_similarity.png
+    f98e1ca456860718  shap/fig3_rq3_language_shortcut.png
+    1940064fc3b566fc  shap/fig4_faithfulness_sanity_check.png
+    eaf23deba751f726  shap/rq3_hin_vs_eng_only.csv
+    25243fbed4064d2e  shap/rq3_language_attribution_share.csv
+    5491345cd31e987b  shap/shap_sample_uids.csv
+    c22238485735dab8  shap/top10_words_min3.csv
+    8b091965db8cb647  shap/top15_words_min3.csv
+    cbcc8344e389b890  shap/top15_words_per_class.csv
+    306a664963cf5826  shap/top20_overlap_min3.csv
+    2ac59bb8d2be3fc6  shap/top20_word_overlap_jaccard.csv
+    8cdfa62cb53a1945  shap/word_attributions.csv
+    420753da912eac78  summary/table_a_dataset_comparison.csv
+    cca74c76e6f0c98e  summary/table_b_results_vs_literature.csv
+    f4aea9ff70254d75  summary/table_c_paired_bootstrap.csv
+    4d54a82223439771  transformers/additional_models_summary.csv
+    02dd0942ff6ad815  transformers/mbert_sentimix_test_preds.csv
+    833d46ff4026c774  transformers/mbert_sentimix_training_log.csv
+    1938f1670ccf698b  transformers/mdeberta_v3_base_test_preds.csv
+    81ee5329fc8f35fc  transformers/mdeberta_v3_base_training_log.csv
+    e4d9ee4bfcac65d8  transformers/paired_bootstrap_tests.csv
+    22d5098669d73f12  transformers/per_class_f1_all_models.csv
+    46ee4b9a77c121e1  transformers/svc_test_preds.csv
+    9c8c0774d9063363  transformers/timing_benchmark_500.csv
+    ce0cb3e0b05cd7bd  transformers/transformer_evaluation_summary.csv
+    17fc808b25049f2d  transformers/xlm_roberta_base_test_preds.csv
+    33f7b30dec1c5177  transformers/xlm_roberta_base_training_log.csv
+    ce11645a32ddabab  transformers/xlm_roberta_malayalam_test_preds.csv
+    efbd014d8a4a07a2  transformers/xlm_roberta_malayalam_training_log.csv
+    40ae2f301de7f9cb  transformers/xlm_roberta_tamil_test_preds.csv
+    419325628948038d  transformers/xlm_roberta_tamil_training_log.csv
+    a3e5411444d8ceac  verified_numbers.csv
+    51896b16b6f287d1  vocabulary_check.csv
+
+STEP 5: REPORT NUMBERS VERIFICATION (ALL PASS)
+  - table_b_results_vs_literature.csv (all 21 rows): PASS (exact match)
+  - additional_models_summary.csv (68.62 / 63.52 / 71.46): PASS
+  - table_c_paired_bootstrap.csv:
+      XLM-R vs linear SVM      +4.41  [+2.77, +6.15] : PASS
+      mDeBERTa vs linear SVM   +4.24  [+2.59, +5.91] : PASS
+      mDeBERTa vs XLM-R        -0.17  [-1.54, +1.37] : PASS
+  - top20_overlap_min3.csv:
+      negative 11/29 = 0.3793 | neutral 3/37 = 0.0811 | positive 14/26 = 0.5385 : PASS
+  - faithfulness_with_ci.csv:
+      Overall      124/300 = 41.33 [35.90, 46.98] vs 33/300 = 11.00 [7.94, 15.05], diff 30.33 : PASS
+      True Neg     49 vs 16, diff 33.00 : PASS
+      True Neutral 36 vs 13, diff 23.00 : PASS
+      True Pos     39 vs 4,  diff 35.00 : PASS
+  - rq3_hin_vs_eng_only.csv:
+      Linear-SVM all       63.90 [60.27, 67.61] vs token 58.66 : PASS
+      Linear-SVM negative  83.69 [80.45, 86.66] vs token 71.00 : PASS
+      XLM-RoBERTa all      61.70 [58.21, 65.19] vs token 58.66 : PASS
+      XLM-RoBERTa negative 73.70 [69.27, 77.93] vs token 67.53 : PASS
+
+STEP 6: OUTCOME
+  All 12 local notebooks reproduced all 132 result files byte-for-byte with zero drift.
+  Regenerated files left in place.

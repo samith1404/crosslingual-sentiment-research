@@ -1,0 +1,2 @@
+model,params,accuracy,weighted_f1,macro_f1
+Logistic Regression,C=1.0,0.5983,0.5982,0.6027

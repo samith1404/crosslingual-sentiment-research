@@ -1,0 +1,4 @@
+Dataset,Source & Platform,Total Items,Splits Used,Classes,Avg Words / Item,% Native Script,% Items with Emoji,Test Class Distribution
+SentiMix Hinglish,SemEval-2020 Task 9 (Twitter),"20,000","14,000 train / 3,000 dev / 3,000 test","3 (positive, neutral, negative)",26.11,0.64%,18.89%,"Neutral: 36.67% (1,100), Positive: 33.33% (1,000), Negative: 30.00% (900)"
+DravidianCodeMix Tamil,"Chakravarthi et al., 2022 (YouTube)","41,933","33,533 train / 4,209 dev / 4,191 test","4 (Positive, Negative, Mixed_feelings, unknown_state)",10.42,19.94%,4.56%,"Positive: 59.72% (2,503), unknown_state: 15.06% (631), Negative: 13.05% (547), Mixed_feelings: 12.17% (510)"
+DravidianCodeMix Malayalam,"Chakravarthi et al., 2022 (YouTube)","18,171","14,514 train / 1,841 dev / 1,816 test","4 (Positive, Negative, Mixed_feelings, unknown_state)",10.42,43.58%,6.19%,"Positive: 41.57% (755), unknown_state: 35.52% (645), Negative: 15.69% (285), Mixed_feelings: 7.21% (131)"

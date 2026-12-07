@@ -1,0 +1,4 @@
+Comparison,Model A,Model B,Mean Difference (percentage points),95% Bootstrap CI,Includes Zero (0.0),Statistically Significant (p < 0.05)
+XLM-R vs Linear SVM,Linear SVM (C=0.1),XLM-RoBERTa-base,+4.41,"[+2.77, +6.15]",False,Yes
+mDeBERTa vs Linear SVM,Linear SVM (C=0.1),mDeBERTa-v3-base,+4.24,"[+2.59, +5.91]",False,Yes
+mDeBERTa vs XLM-R,XLM-RoBERTa-base,mDeBERTa-v3-base,-0.17,"[-1.54, +1.37]",True,No

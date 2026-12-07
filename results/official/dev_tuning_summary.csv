@@ -1,0 +1,17 @@
+model,params,accuracy,weighted_f1,macro_f1
+Multinomial Naive Bayes,alpha=0.01,0.5847,0.5802,0.5867
+Multinomial Naive Bayes,alpha=0.1,0.593,0.587,0.5937
+Multinomial Naive Bayes,alpha=0.5,0.5973,0.5906,0.5974
+Multinomial Naive Bayes,alpha=1.0,0.5933,0.587,0.5939
+Logistic Regression,C=0.01,0.4857,0.4151,0.3969
+Logistic Regression,C=0.1,0.586,0.5875,0.5909
+Logistic Regression,C=1.0,0.5983,0.5982,0.6027
+Logistic Regression,C=10.0,0.5697,0.5695,0.5743
+Linear SVC,C=0.01,0.5783,0.5787,0.5824
+Linear SVC,C=0.1,0.6,0.598,0.6032
+Linear SVC,C=1.0,0.574,0.5734,0.5782
+Linear SVC,C=10.0,0.525,0.5251,0.5295
+Random Forest,n_est=100_depth=20,0.5597,0.5574,0.5556
+Random Forest,n_est=100_depth=50,0.579,0.5811,0.5841
+Random Forest,n_est=100_depth=None,0.5883,0.5901,0.594
+Random Forest,n_est=300_depth=None,0.5877,0.5897,0.5937

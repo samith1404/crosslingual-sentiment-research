@@ -1,0 +1,45 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter temporary checkpoints
+.ipynb_checkpoints/
+
+# OS and IDE files
+.DS_Store
+._*
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+
+# Large model checkpoints and HuggingFace cache
+models/
+*.bin
+*.safetensors
+*.pt
+*.ckpt
+.cache/
+
+# Archives, backups and personal administrative documents
+*.zip
+*.bak
+*_BACKUP.*
+docs/
+printouts/
+data/raw/marc_en_train.jsonl.gz
+data/processed/marc_en_binary.csv

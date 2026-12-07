@@ -1,0 +1,3 @@
+Model,Architecture,Test Weighted F1 (%),Test Accuracy (%),Bootstrap 95% CI,Best Dev Epoch,Dev Weighted F1 (%)
+XLM-RoBERTa-base,xlm-roberta-base,71.62,71.67,"[69.92%, 73.15%]",4,63.94
+mDeBERTa-v3-base,microsoft/mdeberta-v3-base,71.47,71.43,"[69.86%, 73.00%]",4,64.07

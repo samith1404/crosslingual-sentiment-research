@@ -1,0 +1,62 @@
+Running the Colab Notebooks (11, 13, and 15)
+============================================
+
+1. What each notebook runs
+   - Notebook 11 (11_transformers_sentimix_colab.ipynb):
+     Fine-tunes XLM-RoBERTa-base and mDeBERTa-v3-base on the official
+     SemEval-2020 Task 9 (SentiMix Hindi-English) splits and runs paired
+     bootstrap significance tests.
+   - Notebook 13 (13_shap_explanations_colab.ipynb):
+     Computes token-level SHAP values for XLM-RoBERTa and Linear SVM on a
+     stratified 300-tweet SentiMix test sample, along with faithfulness checks.
+   - Notebook 15 (15_transformers_additional_colab.ipynb):
+     Fine-tunes three extra transformer baselines: mBERT on SentiMix (3-class),
+     and XLM-RoBERTa-base on Tamil-English and Malayalam-English (4-class).
+
+2. Colab runtime
+   - Open Runtime -> Change runtime type.
+   - Select GPU -> T4 (15-16 GB VRAM) and save.
+
+3. Staging the datasets for Google Drive
+   Run the helper script from the archive root (or inside artefact/):
+
+     python3 artefact/colab/upload_to_colab.py [path_to_google_drive_folder]
+
+   This sets up:
+     MyDrive/thesis/colab_upload/data/raw/sentimix_official/
+     MyDrive/thesis/colab_upload/data/raw/dravidian/DravidianCodeMix/
+     MyDrive/thesis/colab_upload/results/transformers/
+     MyDrive/thesis/colab_upload/results/shap/
+
+   and copies the 4 official SentiMix files and 6 DravidianCodeMix files:
+     - Hinglish_train_14k_split_conll.txt
+     - Hinglish_dev_3k_split_conll.txt
+     - Hinglish_test_unalbelled_conll_updated.txt
+     - Hinglish_test_labels.txt
+     - tamil_sentiment_full_train.csv, tamil_sentiment_full_dev.csv, tamil_sentiment_full_test.csv
+     - mal_full_sentiment_train.csv, mal_full_sentiment_dev.csv, mal_full_sentiment_test.csv
+
+4. Packages installed inside Colab
+   Each notebook mounts Google Drive and installs the extra packages it needs:
+
+     !pip install -q ftfy sentencepiece protobuf "transformers<5" shap
+
+   transformers is kept on 4.x ("transformers<5") so the training code runs
+   without breaking API changes.
+
+5. Outputs and disk space
+   - Notebook 11 writes to MyDrive/thesis/colab_upload/results/transformers/:
+     transformer_evaluation_summary.csv, paired_bootstrap_tests.csv,
+     timing_benchmark_500.csv, xlm_roberta_base_test_preds.csv,
+     mdeberta_v3_base_test_preds.csv, and training logs.
+   - Notebook 13 writes to MyDrive/thesis/colab_upload/results/shap/:
+     shap_sample_uids.csv, word_attributions.csv, top15_words_per_class.csv,
+     top20_word_overlap_jaccard.csv, rq3_language_attribution_share.csv,
+     rq3_hin_vs_eng_only.csv, faithfulness_sanity_check.csv, and
+     fig1_top_words_by_shap.png through fig4_faithfulness_sanity_check.png.
+   - Notebook 15 writes to MyDrive/thesis/colab_upload/results/transformers/:
+     additional_models_summary.csv, mbert_sentimix_test_preds.csv,
+     xlm_roberta_tamil_test_preds.csv, xlm_roberta_malayalam_test_preds.csv,
+     and training logs.
+   - Model checkpoints are written to temporary Colab disk ('/content/models/')
+     so they do not fill up Google Drive.

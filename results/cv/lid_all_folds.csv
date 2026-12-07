@@ -1,0 +1,161 @@
+model,params,fold,accuracy,macro_f1,precision,recall
+Multinomial Naive Bayes,alpha=0.01,1,0.7803,0.789,0.8007,0.7869
+Multinomial Naive Bayes,alpha=0.01,2,0.8027,0.7004,0.8687,0.6739
+Multinomial Naive Bayes,alpha=0.01,3,0.7886,0.8088,0.8201,0.806
+Multinomial Naive Bayes,alpha=0.01,4,0.793,0.7768,0.8498,0.7453
+Multinomial Naive Bayes,alpha=0.01,5,0.8132,0.8358,0.8389,0.834
+Multinomial Naive Bayes,alpha=0.01,6,0.8185,0.8422,0.8433,0.8414
+Multinomial Naive Bayes,alpha=0.01,7,0.4438,0.3948,0.3581,0.488
+Multinomial Naive Bayes,alpha=0.01,8,0.7229,0.7387,0.7998,0.7126
+Multinomial Naive Bayes,alpha=0.01,9,0.8129,0.8535,0.853,0.854
+Multinomial Naive Bayes,alpha=0.01,10,0.7305,0.644,0.8152,0.6152
+Multinomial Naive Bayes,alpha=0.1,1,0.7803,0.789,0.8007,0.7869
+Multinomial Naive Bayes,alpha=0.1,2,0.8022,0.7001,0.8684,0.6735
+Multinomial Naive Bayes,alpha=0.1,3,0.7882,0.8084,0.8198,0.8056
+Multinomial Naive Bayes,alpha=0.1,4,0.7932,0.777,0.8499,0.7455
+Multinomial Naive Bayes,alpha=0.1,5,0.8132,0.8358,0.8389,0.834
+Multinomial Naive Bayes,alpha=0.1,6,0.8181,0.8418,0.8428,0.841
+Multinomial Naive Bayes,alpha=0.1,7,0.4437,0.3946,0.358,0.4878
+Multinomial Naive Bayes,alpha=0.1,8,0.7229,0.7387,0.7998,0.7126
+Multinomial Naive Bayes,alpha=0.1,9,0.8129,0.8535,0.853,0.854
+Multinomial Naive Bayes,alpha=0.1,10,0.7303,0.6438,0.815,0.615
+Multinomial Naive Bayes,alpha=0.5,1,0.7803,0.789,0.8007,0.7869
+Multinomial Naive Bayes,alpha=0.5,2,0.8018,0.6998,0.8681,0.6731
+Multinomial Naive Bayes,alpha=0.5,3,0.7878,0.8081,0.8194,0.8053
+Multinomial Naive Bayes,alpha=0.5,4,0.7932,0.777,0.8499,0.7455
+Multinomial Naive Bayes,alpha=0.5,5,0.814,0.8366,0.8395,0.8348
+Multinomial Naive Bayes,alpha=0.5,6,0.8181,0.8418,0.8428,0.8411
+Multinomial Naive Bayes,alpha=0.5,7,0.4432,0.3942,0.3577,0.4873
+Multinomial Naive Bayes,alpha=0.5,8,0.7256,0.7406,0.8014,0.7144
+Multinomial Naive Bayes,alpha=0.5,9,0.8131,0.8536,0.8531,0.8542
+Multinomial Naive Bayes,alpha=0.5,10,0.729,0.6429,0.8139,0.6142
+Multinomial Naive Bayes,alpha=1.0,1,0.7801,0.7888,0.8006,0.7867
+Multinomial Naive Bayes,alpha=1.0,2,0.8016,0.6996,0.868,0.673
+Multinomial Naive Bayes,alpha=1.0,3,0.7865,0.8069,0.818,0.8042
+Multinomial Naive Bayes,alpha=1.0,4,0.7932,0.777,0.8499,0.7455
+Multinomial Naive Bayes,alpha=1.0,5,0.813,0.8355,0.8382,0.8339
+Multinomial Naive Bayes,alpha=1.0,6,0.8181,0.8416,0.8426,0.8409
+Multinomial Naive Bayes,alpha=1.0,7,0.4431,0.394,0.3577,0.487
+Multinomial Naive Bayes,alpha=1.0,8,0.7253,0.7404,0.8013,0.7142
+Multinomial Naive Bayes,alpha=1.0,9,0.8131,0.8536,0.8531,0.8542
+Multinomial Naive Bayes,alpha=1.0,10,0.7279,0.642,0.8131,0.6133
+Logistic Regression,C=0.01,1,0.784,0.7812,0.8187,0.7811
+Logistic Regression,C=0.01,2,0.8003,0.6608,0.8601,0.6514
+Logistic Regression,C=0.01,3,0.7849,0.7996,0.8227,0.7974
+Logistic Regression,C=0.01,4,0.8297,0.7544,0.8743,0.7219
+Logistic Regression,C=0.01,5,0.8061,0.8263,0.8351,0.8235
+Logistic Regression,C=0.01,6,0.7961,0.8157,0.8294,0.8126
+Logistic Regression,C=0.01,7,0.4446,0.3846,0.3383,0.4871
+Logistic Regression,C=0.01,8,0.6744,0.6652,0.751,0.6311
+Logistic Regression,C=0.01,9,0.8115,0.8473,0.8556,0.8443
+Logistic Regression,C=0.01,10,0.7164,0.5917,0.7978,0.5778
+Logistic Regression,C=0.1,1,0.799,0.8036,0.8238,0.8009
+Logistic Regression,C=0.1,2,0.9016,0.9224,0.9213,0.9235
+Logistic Regression,C=0.1,3,0.7873,0.8065,0.8183,0.8043
+Logistic Regression,C=0.1,4,0.9055,0.9255,0.9271,0.9244
+Logistic Regression,C=0.1,5,0.8067,0.8285,0.8332,0.8265
+Logistic Regression,C=0.1,6,0.8003,0.8205,0.8313,0.8176
+Logistic Regression,C=0.1,7,0.8529,0.8278,0.8316,0.8258
+Logistic Regression,C=0.1,8,0.8055,0.8491,0.8493,0.8551
+Logistic Regression,C=0.1,9,0.808,0.844,0.8502,0.8421
+Logistic Regression,C=0.1,10,0.8116,0.8494,0.8545,0.8469
+Logistic Regression,C=1.0,1,0.7892,0.7948,0.8126,0.7926
+Logistic Regression,C=1.0,2,0.9009,0.9225,0.9218,0.9233
+Logistic Regression,C=1.0,3,0.7876,0.8059,0.8198,0.8035
+Logistic Regression,C=1.0,4,0.9026,0.9232,0.9238,0.9228
+Logistic Regression,C=1.0,5,0.7972,0.8195,0.8256,0.8172
+Logistic Regression,C=1.0,6,0.7904,0.8076,0.827,0.8048
+Logistic Regression,C=1.0,7,0.8483,0.8206,0.8275,0.818
+Logistic Regression,C=1.0,8,0.7985,0.8446,0.8435,0.8498
+Logistic Regression,C=1.0,9,0.7718,0.8182,0.8207,0.8169
+Logistic Regression,C=1.0,10,0.7975,0.8392,0.8422,0.8377
+Logistic Regression,C=10.0,1,0.8003,0.8093,0.8198,0.8066
+Logistic Regression,C=10.0,2,0.8904,0.9145,0.9133,0.916
+Logistic Regression,C=10.0,3,0.7796,0.8013,0.8097,0.7993
+Logistic Regression,C=10.0,4,0.8978,0.9197,0.9204,0.9191
+Logistic Regression,C=10.0,5,0.7942,0.8168,0.8232,0.8144
+Logistic Regression,C=10.0,6,0.7798,0.7972,0.8173,0.7951
+Logistic Regression,C=10.0,7,0.8355,0.8083,0.8105,0.8071
+Logistic Regression,C=10.0,8,0.7965,0.8432,0.8421,0.8484
+Logistic Regression,C=10.0,9,0.7678,0.8168,0.8176,0.8161
+Logistic Regression,C=10.0,10,0.7901,0.8336,0.8365,0.8321
+Linear SVC,C=0.01,1,0.7932,0.7952,0.8207,0.7934
+Linear SVC,C=0.01,2,0.8978,0.9156,0.9185,0.9129
+Linear SVC,C=0.01,3,0.7884,0.8041,0.8235,0.8019
+Linear SVC,C=0.01,4,0.9004,0.9161,0.9222,0.9104
+Linear SVC,C=0.01,5,0.8033,0.8245,0.8293,0.823
+Linear SVC,C=0.01,6,0.7985,0.8181,0.8301,0.8153
+Linear SVC,C=0.01,7,0.8523,0.8268,0.8311,0.8247
+Linear SVC,C=0.01,8,0.8014,0.8446,0.8466,0.8484
+Linear SVC,C=0.01,9,0.8087,0.8407,0.8463,0.8413
+Linear SVC,C=0.01,10,0.8096,0.8417,0.8504,0.8347
+Linear SVC,C=0.1,1,0.7941,0.7994,0.8173,0.7971
+Linear SVC,C=0.1,2,0.9,0.9209,0.9198,0.922
+Linear SVC,C=0.1,3,0.7861,0.8055,0.8164,0.8035
+Linear SVC,C=0.1,4,0.9018,0.9206,0.9226,0.9189
+Linear SVC,C=0.1,5,0.7964,0.8171,0.824,0.8154
+Linear SVC,C=0.1,6,0.7955,0.813,0.83,0.8103
+Linear SVC,C=0.1,7,0.8498,0.8231,0.8287,0.8207
+Linear SVC,C=0.1,8,0.8025,0.8448,0.8456,0.8492
+Linear SVC,C=0.1,9,0.7687,0.8108,0.8105,0.8133
+Linear SVC,C=0.1,10,0.7931,0.828,0.8366,0.8211
+Linear SVC,C=1.0,1,0.785,0.7905,0.8077,0.7886
+Linear SVC,C=1.0,2,0.8932,0.916,0.9147,0.9174
+Linear SVC,C=1.0,3,0.7845,0.8023,0.8175,0.8001
+Linear SVC,C=1.0,4,0.8976,0.9179,0.9188,0.9171
+Linear SVC,C=1.0,5,0.7942,0.816,0.8233,0.8137
+Linear SVC,C=1.0,6,0.7858,0.803,0.823,0.8005
+Linear SVC,C=1.0,7,0.8478,0.8201,0.827,0.8175
+Linear SVC,C=1.0,8,0.7974,0.8426,0.8421,0.8474
+Linear SVC,C=1.0,9,0.7645,0.8111,0.811,0.8119
+Linear SVC,C=1.0,10,0.7885,0.8286,0.8334,0.8256
+Linear SVC,C=10.0,1,0.7887,0.7976,0.8083,0.7954
+Linear SVC,C=10.0,2,0.8919,0.9153,0.9135,0.9174
+Linear SVC,C=10.0,3,0.7811,0.7992,0.8143,0.7971
+Linear SVC,C=10.0,4,0.8967,0.9175,0.9176,0.9176
+Linear SVC,C=10.0,5,0.7938,0.8164,0.8223,0.8143
+Linear SVC,C=10.0,6,0.7856,0.8029,0.823,0.8004
+Linear SVC,C=10.0,7,0.8466,0.819,0.8251,0.8166
+Linear SVC,C=10.0,8,0.7939,0.8403,0.8385,0.8461
+Linear SVC,C=10.0,9,0.7652,0.8115,0.8116,0.8123
+Linear SVC,C=10.0,10,0.7802,0.8235,0.828,0.8208
+Random Forest,n_est=100_depth=20,1,0.7375,0.6945,0.8138,0.7223
+Random Forest,n_est=100_depth=20,2,0.5318,0.2945,0.7339,0.3617
+Random Forest,n_est=100_depth=20,3,0.7326,0.7122,0.8186,0.7332
+Random Forest,n_est=100_depth=20,4,0.8018,0.7091,0.8914,0.669
+Random Forest,n_est=100_depth=20,5,0.7244,0.6972,0.8199,0.7245
+Random Forest,n_est=100_depth=20,6,0.5309,0.3506,0.4378,0.4068
+Random Forest,n_est=100_depth=20,7,0.4077,0.3332,0.3752,0.424
+Random Forest,n_est=100_depth=20,8,0.6304,0.5745,0.7984,0.5597
+Random Forest,n_est=100_depth=20,9,0.5837,0.3683,0.449,0.4072
+Random Forest,n_est=100_depth=20,10,0.576,0.3781,0.787,0.4086
+Random Forest,n_est=100_depth=50,1,0.7823,0.7793,0.8169,0.7795
+Random Forest,n_est=100_depth=50,2,0.7855,0.6067,0.8688,0.6105
+Random Forest,n_est=100_depth=50,3,0.774,0.7805,0.8267,0.7812
+Random Forest,n_est=100_depth=50,4,0.8202,0.7466,0.8776,0.7093
+Random Forest,n_est=100_depth=50,5,0.794,0.8082,0.8335,0.8055
+Random Forest,n_est=100_depth=50,6,0.5759,0.4215,0.4258,0.4628
+Random Forest,n_est=100_depth=50,7,0.437,0.3826,0.3708,0.4711
+Random Forest,n_est=100_depth=50,8,0.7414,0.7331,0.8125,0.6968
+Random Forest,n_est=100_depth=50,9,0.6666,0.4673,0.4721,0.4907
+Random Forest,n_est=100_depth=50,10,0.6133,0.4786,0.7587,0.4691
+Random Forest,n_est=100_depth=None,1,0.7945,0.798,0.8197,0.7959
+Random Forest,n_est=100_depth=None,2,0.8919,0.9144,0.9124,0.9166
+Random Forest,n_est=100_depth=None,3,0.8056,0.8249,0.8331,0.8225
+Random Forest,n_est=100_depth=None,4,0.898,0.9194,0.9208,0.9184
+Random Forest,n_est=100_depth=None,5,0.7944,0.8172,0.8217,0.8156
+Random Forest,n_est=100_depth=None,6,0.777,0.794,0.8146,0.7923
+Random Forest,n_est=100_depth=None,7,0.8335,0.8079,0.8081,0.8078
+Random Forest,n_est=100_depth=None,8,0.7989,0.8447,0.8434,0.8507
+Random Forest,n_est=100_depth=None,9,0.7296,0.7817,0.783,0.7824
+Random Forest,n_est=100_depth=None,10,0.7371,0.778,0.7996,0.7784
+Random Forest,n_est=300_depth=None,1,0.7967,0.8002,0.8221,0.798
+Random Forest,n_est=300_depth=None,2,0.8926,0.9151,0.9134,0.917
+Random Forest,n_est=300_depth=None,3,0.7798,0.7962,0.8138,0.7946
+Random Forest,n_est=300_depth=None,4,0.8996,0.921,0.9221,0.9201
+Random Forest,n_est=300_depth=None,5,0.7944,0.8169,0.8219,0.8152
+Random Forest,n_est=300_depth=None,6,0.7834,0.7995,0.8216,0.7975
+Random Forest,n_est=300_depth=None,7,0.8338,0.8067,0.8085,0.8056
+Random Forest,n_est=300_depth=None,8,0.7869,0.8349,0.8356,0.8415
+Random Forest,n_est=300_depth=None,9,0.7328,0.7837,0.7863,0.784
+Random Forest,n_est=300_depth=None,10,0.7712,0.8118,0.8231,0.8104

@@ -1,0 +1,2 @@
+model,params,accuracy,weighted_f1,macro_f1
+Linear SVC,C=1.0,0.574,0.5734,0.5782

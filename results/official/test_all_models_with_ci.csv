@@ -1,0 +1,6 @@
+Model,Best Setting,Accuracy,Weighted F1,Macro F1,CI Low,CI High,Weighted F1 (%),CI Low (%),CI High (%)
+Majority Baseline,most_frequent (neutral),0.3667,0.1967,0.1789,0.1821,0.2134,19.67,18.21,21.34
+Multinomial Naive Bayes,alpha=0.5,0.654,0.6496,0.6551,0.633,0.6682,64.96,63.3,66.82
+Logistic Regression,C=1.0,0.6663,0.6683,0.6711,0.6527,0.6863,66.83,65.27,68.63
+Linear SVC,C=0.1,0.671,0.6723,0.6749,0.6542,0.6884,67.23,65.42,68.84
+Random Forest,n_est=100_depth=None,0.648,0.6505,0.653,0.6333,0.6669,65.05,63.33,66.69

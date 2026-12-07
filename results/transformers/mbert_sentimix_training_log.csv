@@ -1,0 +1,5 @@
+epoch,train_loss,dev_weighted_f1,dev_accuracy,epoch_time_sec,is_best
+1,0.9517,0.5913,0.5947,169.48,True
+2,0.7992,0.6122,0.6097,175.57,True
+3,0.6797,0.6163,0.6177,173.46,True
+4,0.572,0.6066,0.608,173.4,False

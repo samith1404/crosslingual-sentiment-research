@@ -1,0 +1,11 @@
+model,params,fold,accuracy,macro_f1,precision,recall
+Random Forest,n_est=100_depth=20,1,0.7375,0.6945,0.8138,0.7223
+Random Forest,n_est=100_depth=20,2,0.5318,0.2945,0.7339,0.3617
+Random Forest,n_est=100_depth=20,3,0.7326,0.7122,0.8186,0.7332
+Random Forest,n_est=100_depth=20,4,0.8018,0.7091,0.8914,0.669
+Random Forest,n_est=100_depth=20,5,0.7244,0.6972,0.8199,0.7245
+Random Forest,n_est=100_depth=20,6,0.5309,0.3506,0.4378,0.4068
+Random Forest,n_est=100_depth=20,7,0.4077,0.3332,0.3752,0.424
+Random Forest,n_est=100_depth=20,8,0.6304,0.5745,0.7984,0.5597
+Random Forest,n_est=100_depth=20,9,0.5837,0.3683,0.449,0.4072
+Random Forest,n_est=100_depth=20,10,0.576,0.3781,0.787,0.4086

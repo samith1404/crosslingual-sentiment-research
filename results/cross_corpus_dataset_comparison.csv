@@ -1,0 +1,4 @@
+Dataset,Number of Items,Number of Classes,Majority-Class Share,Mean Words per Item,% Items Containing Emoji,% Items with Native Script,% Items with >=1 Latin Word
+SentiMix Hinglish (train),"14,000",3,37.60% (neutral),26.1091,18.89%,0.64%,100.00%
+"DravidianCodeMix Tamil (train, 4-class)","33,533",4,59.41% (Positive),10.4178,4.56%,19.94%,84.76%
+"DravidianCodeMix Malayalam (train, 4-class)","14,514",4,43.91% (Positive),10.4221,6.19%,43.58%,74.55%

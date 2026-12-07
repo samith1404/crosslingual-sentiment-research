@@ -1,0 +1,21 @@
+notebook,metric,value,how_computed
+02_sentimix_preparation,SentiMix Total Parsed Tweets,14002,Count of meta lines in data/raw/train_14k_split_conll.txt
+02_sentimix_preparation,SentiMix Label Counts,"{'neutral': 5264, 'negative': 4102, 'positive': 4634, 'Eng': 2}",pd.Series(all_meta_labels).value_counts().to_dict()
+02_sentimix_preparation,SentiMix Anomaly Explanation,2 tweets have corrupt label 'Eng' (5264 neutral + 4634 positive + 4102 negative + 2 Eng = 14002),Calculated exact sum of label value_counts including non-standard Eng tag
+01_dataset_verification,MARC Raw Row Count,200000,Line count of raw data/raw/marc_en_train.jsonl.gz
+01_dataset_verification,MARC Clean Valid Count (Nulls/Dupes Removed),"200000 (Nulls dropped: 0, Dupes dropped: 0)",Iterated JSONL dropping empty review bodies and duplicate review_ids
+01_dataset_verification,MARC Binary Class Count (Excluding 3-Star),"Total 160000: 0=80000, 1=80000","Filtered stars != 3, mapped 1-2 to 0 and 4-5 to 1"
+04_pipeline_analysis,Mean Raw Tweet Length (words),26.32,df['text'].apply(lambda x: len(str(x).split())).mean()
+04_pipeline_analysis,Mean Cleaned Tweet Length (words),21.64,df['cleaned_text'].apply(lambda x: len(str(x).split())).mean()
+04_pipeline_analysis,Total Tokens in CONLL,365526,Parsed token lines in data/raw/train_14k_split_conll.txt
+04_pipeline_analysis,CONLL Token Language Split (Counts),"{'Hin': 169893, 'Eng': 121410, 'O': 73703, 'EMT': 520}",df_conll_toks['tag'].value_counts()
+04_pipeline_analysis,CONLL Token Language Split (%),"{'Hin': 46.48, 'Eng': 33.22, 'O': 20.16, 'EMT': 0.14}",(df_conll_toks['tag'].value_counts(normalize=True)*100).round(2)
+07_vocabulary_construction,Hinglish Word-Level Vocabulary Size,33464,len(set(str(text).split() for text in sentimix_preprocessed))
+07_vocabulary_construction,Singleton Tokens (Count & %),22851 / 33464 (68.29%),Count of vocabulary types appearing exactly once in SentiMix cleaned text
+07_vocabulary_construction,MARC Full Word Vocabulary Size (No Cutoff),39671,CountVectorizer().fit(marc_en_binary['text']).vocabulary_
+07_vocabulary_construction,MARC Frequency Cutoff Explanation,"17,441 figure comes from setting max_features=17441 in TfidfVectorizer or joint overlap filter","Compared full 39,671 vocabulary against max_features=17441"
+07_vocabulary_construction,Hinglish Subword Vocabulary Size (bert-base-uncased),9843,bert-base-uncased AutoTokenizer.tokenize() unique tokens on SentiMix
+07_vocabulary_construction,"Vocabulary Coverage at 5k, 10k, 14k, 17k (SentiMix Corpus)","{'5k': '153411/189073 (81.14%)', '10k': '164996/189073 (87.27%)', '14k': '169609/189073 (89.71%)', '17k': '172609/189073 (91.29%)'}","Coverage of top K frequency types on 189,073 total token occurrences"
+05_language_identification,Models Present in Notebook 05,"Rule-Based Heuristic, Multinomial Naive Bayes, SGD Linear Classifier (log_loss), Logistic Regression, Random Forest",Inspected code cells in 05_language_identification.ipynb
+05_language_identification,Ground Truth Labels in Notebook 05,"Eng (English), Hin (Hindi/Hinglish), O (Other/Punctuation)",CONLL token language annotations tag field
+06_classical_nlp_baseline,Features Used in Notebook 06,"Word n-grams only (ngram_range=(1, 2), max_features=10000)",Inspected TfidfVectorizer in 06_classical_nlp_baseline.ipynb

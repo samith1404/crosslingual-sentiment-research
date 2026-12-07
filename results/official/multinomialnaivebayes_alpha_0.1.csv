@@ -1,0 +1,2 @@
+model,params,accuracy,weighted_f1,macro_f1
+Multinomial Naive Bayes,alpha=0.1,0.593,0.587,0.5937

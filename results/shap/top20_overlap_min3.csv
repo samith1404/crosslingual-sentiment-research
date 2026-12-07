@@ -1,0 +1,4 @@
+pred_label,shared_words,union_words,jaccard,shared_list
+negative,11,29,0.3793,"aukat, bjp, chor, chutiya, chutiye, fake, pakistan, saale, sale, tere, tum"
+neutral,3,37,0.0811,"bad, but, desh"
+positive,14,26,0.5385,"allah, bahut, best, birthday, bless, congratulations, good, great, happy, jeet, love, proud, subhkamnaye, thank"

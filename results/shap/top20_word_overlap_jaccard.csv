@@ -1,0 +1,4 @@
+predicted_class,svm_top20_count,xlm_top20_count,shared_count,union_count,jaccard_similarity,jaccard_percent,shared_words
+negative,20,20,5,35,0.1429,14.29,"aukat, chutiya, chutiye, randi, saale"
+neutral,20,20,2,38,0.0526,5.26,"great, love"
+positive,20,20,8,32,0.25,25.0,"congratulations, great, jeet, love, mubarak, nice, proud, subhkamnaye"

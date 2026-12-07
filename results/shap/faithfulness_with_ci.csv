@@ -1,0 +1,5 @@
+subset,total_tweets,flips_top3_removed,flip_rate_top3_pct,ci_low_top3,ci_high_top3,flips_random3_removed,flip_rate_random3_pct,ci_low_random3,ci_high_random3,difference_pp
+Overall (300 Valid Sample Tweets),300,124,41.33,35.9,46.98,33,11.0,7.94,15.05,30.33
+True Negative,100,49,49.0,39.42,58.65,16,16.0,10.1,24.42,33.0
+True Neutral,100,36,36.0,27.27,45.76,13,13.0,7.76,20.98,23.0
+True Positive,100,39,39.0,30.02,48.8,4,4.0,1.57,9.84,35.0

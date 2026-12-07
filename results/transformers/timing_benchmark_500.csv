@@ -1,0 +1,3 @@
+model,sample_items,batch_size,device,measured_500_sec,est_14k_epoch_sec,est_14k_epoch_min,est_14k_epoch_hrs
+xlm-roberta-base,500,16,cpu,356.15,9972.3,166.21,2.77
+microsoft/mdeberta-v3-base,500,16,cpu,363.44,10176.5,169.61,2.83
