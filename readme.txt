@@ -15,7 +15,7 @@ Folder Structure
 ----------------
 At the archive root:
   docs/        Final report (DOCX and PDF), Configuration Manual (DOCX and
-               247-page PDF with notebook printouts), and presentation slides.
+               PDF), and presentation slides.
   artefact/    All notebooks, raw and processed data, saved results, figures,
                dependencies, and executed notebook PDFs.
 
@@ -177,8 +177,7 @@ Run the notebooks from inside artefact/ in numbered order:
 Additional Evidence Files
 -------------------------
   printouts/
-      Executed PDF printouts of all 15 notebooks (01 to 15), also appended
-      to the Configuration Manual.
+      Executed PDF printouts of all 15 notebooks (01 to 15).
 
   results/restart_run_all_20261201.txt
       Clean-environment Restart & Run All reproducibility log covering all
@@ -190,10 +189,10 @@ Limitations and Reproducibility Notes
 - Notebooks 11, 13, and 15 need a CUDA GPU and were run in Google Colab
   (Tesla T4). Their saved CSV predictions and SHAP tables are included under
   results/ so notebooks 12 and 14 can be re-run locally without retraining.
-- In notebooks 08 and 09, scikit-learn's LogisticRegression and LinearSVC do
-  not fix a random seed, so their solvers can return slightly different
-  weights across runs. A full re-run matches every reported test figure
-  except Tamil-English logistic regression, where weighted F1 can shift by
+- In notebooks 08 and 09, random_state=42 is set on scikit-learn's
+  LogisticRegression and LinearSVC, but small differences have been recorded
+  in Tamil-English logistic regression between runs. A full re-run matches
+  every reported test figure except Tamil-English logistic regression, where weighted F1 can shift by
   up to 0.01 points, macro F1 by up to 0.01 points, and accuracy by up to
   0.04 points. Dev-set tuning scores for logistic regression and linear SVM
   can vary by up to 0.002 points. These shifts are tiny compared with the
