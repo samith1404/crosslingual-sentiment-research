@@ -192,9 +192,10 @@ Limitations and Reproducibility Notes
 - In notebooks 08 and 09, random_state=42 is set on scikit-learn's
   LogisticRegression and LinearSVC, but small differences have been recorded
   in Tamil-English logistic regression between runs. A full re-run matches
-  every reported test figure except Tamil-English logistic regression, where weighted F1 can shift by
-  up to 0.01 points, macro F1 by up to 0.01 points, and accuracy by up to
-  0.04 points. Dev-set tuning scores for logistic regression and linear SVM
-  can vary by up to 0.002 points. These shifts are tiny compared with the
-  95% confidence intervals and do not affect any conclusion. All other models
-  and bootstrap intervals (seed 42) reproduce identically.
+  every reported test figure except Tamil-English logistic regression, where
+  weighted F1 can shift by up to 0.01 points, macro F1 by up to 0.01 points,
+  and accuracy by up to 0.04 points. Dev-set tuning scores for logistic
+  regression and linear SVM can vary by up to 0.002 points. These shifts are
+  small compared with the 95% confidence intervals and do not affect any
+  conclusion. All other models and bootstrap intervals (seed 42) reproduce
+  identically.
